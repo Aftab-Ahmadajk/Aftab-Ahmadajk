@@ -38,7 +38,7 @@ develop scalable, intelligent analytical solutions.
 
 - Reduced weekly budget data transformation time from 
   6 hours to approximately 15 minutes — a more then 90% reduction.
-- Automated the transformation of approximately 4,000 
+- Automated the transformation of approximately 44,000 
   records per weekly budget file.
 - Developed automated data workflows integrating Python, 
   GitHub Actions, APIs, and cloud storage.
