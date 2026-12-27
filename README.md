@@ -12,12 +12,13 @@
 
 ## About Me
 
-I am a self-driven Data Analyst and Business Intelligence 
-Specialist with over 6 years of professional experience, 
+I am a experienced analytics professional who understands financial data,
+develops business intelligence dashboards and automates reporting processes
+to improve operational efficiency. with over 6 years of professional experience, 
 a Master of Commerce (M.Com), and Google certifications 
 in Data Analytics and Advanced Data Analytics.
 
-Currently working as a Data Analytics Executive in the 
+Currently working as a Data Analyst Executive in the 
 energy and utility sector, I specialize in transforming 
 complex financial and operational data into meaningful 
 business insights, interactive dashboards, and automated 
